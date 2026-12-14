@@ -1,0 +1,6 @@
+.env
+.idea/
+pyproject.toml
+uv.lock
+screenshots/
+.python-version
